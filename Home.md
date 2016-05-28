@@ -4,3 +4,4 @@ All the example code used here uses Java 8 syntax. You can use Thinr with Java 7
 
 ## Contents
 - [Thinr VS AsyncTask](thinr_vs_asynctask.md)
+- [Concepts](Concepts.md)
